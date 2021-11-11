@@ -3,7 +3,11 @@
 ## Checklist
 
 ### Update version numbers in the documentation configuration files
-`versioneer` will automatically take care of most of the version numbers, but unfortunately does not work with the documentation configuration. Update the version numbers in `doc/conf.py`. (This step could probably be avoided by moving away from `versioneer`, e.g. to [`setuptools_scm`](https://github.com/pypa/setuptools_scm/).)
+`versioneer` will automatically take care of most of the version numbers, but unfortunately does not work with the documentation configuration. (This step could probably be avoided by moving away from `versioneer`, e.g. to [`setuptools_scm`](https://github.com/pypa/setuptools_scm/).)
+
+* Create a new branch
+* Update the `release` version number in `doc/conf.py`. Use the same semantic version number as used by the tag below.
+* Upload your branch, create a pull request, and have it merged.
 
 ### Create semantic versioning tag
 ```
@@ -35,6 +39,9 @@ Make sure that upload succeeds, that page https://test.pypi.org/project/physical
 `twine upload dist/*`
 
 Note that there are two separate accounts for PyPI and PyPI test! Check again that the page on PyPI looks good, and that `pip install` works.
+
+#### Update conda
+Head over to https://github.com/conda-forge/physical_validation-feedstock and check for a PR posted by a bot. Review the PR and merge it.
 
 ## Documentation
 
