@@ -50,3 +50,16 @@ Following the checklist above will automatically create a new `stable` documenta
 `latest` will always point to current `master` `HEAD`.
 
 https://docs.readthedocs.io/en/stable/versions.html
+
+## Zenodo DOI
+The Zenodo integration is only picking up GitHub Releases, not Git tags, so we also need to create a GitHub Release.
+
+* Open https://github.com/shirtsgroup/physical_validation/releases.
+* Click "Draft a new release".
+* In the "Choose a tag" dropdown menu, pick the tag you just uploaded.
+* Click on "Auto-generate release notes". This will populate the title and description of the release.
+* Leave the title (which should simply be the tag name, i.e. the version number) as is.
+* Reformulate the description to highlight the important changes. Leave out commits like "bumped the version number".
+* Optionally, acknowledge people that helped.
+* Leave the "Full Changelog:" link.
+* Publish the release.
